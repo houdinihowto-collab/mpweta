@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.nbc
+*.nbi
+pylibs/
+cache/
+render/
+hip/backup/
+*.log
+*.cpio
+cupy_report.json

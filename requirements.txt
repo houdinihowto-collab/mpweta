@@ -1,0 +1,5 @@
+numpy
+scipy
+pyamg
+numba        # optional: faster P2G/G2P on CPU
+cupy-cuda13x # optional: GPU backend
